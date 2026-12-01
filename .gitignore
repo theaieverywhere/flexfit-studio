@@ -1,0 +1,9 @@
+# Secrets — the API key lives here. Never commit it!
+.env
+.env.backup
+
+# Dependencies
+node_modules/
+
+# OS noise
+.DS_Store
